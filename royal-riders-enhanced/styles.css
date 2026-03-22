@@ -1,0 +1,147 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    color:#ffcc00;
+    margin:0;
+}
+
+/* BIKES */
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+    max-width:1200px;
+    margin:0 auto;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    width:250px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit: cover;
+    border-radius:10px;
+}
+
+.price{
+    color:green;
+    font-weight:bold;
+    font-size:1.2em;
+}
+
+button{
+    background:#ffcc00;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:5px;
+    font-weight:bold;
+    transition: background 0.3s;
+}
+
+button:hover{
+    background:#e6b800;
+}
+
+/* DASHBOARD */
+.dashboard{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    max-width:1200px;
+    margin:20px auto;
+}
+
+#history, #rec-bikes{
+    margin:20px 0;
+}
+
+.rec-card{
+    background:#f0f8ff;
+    padding:10px;
+    margin:10px 0;
+    border-radius:5px;
+    border-left:4px solid #ffcc00;
+}
+
+/* FORM */
+.form-box{
+    background:white;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    max-width:500px;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    box-sizing: border-box;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    text-decoration:none;
+    font-size:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.whatsapp:hover{
+    transform: scale(1.1);
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media (max-width:768px){
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .card{
+        width:90%;
+    }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROYAL RIDERS - Smart Bike Booking</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header>
+<h1>ROYAL RIDERS</h1>
+<p>Smart Bike Booking with AI Recommendations</p>
+</header>
+
+<div class="container">
+<div class="card" data-bike="Royal Enfield">
+<img src="../project/royal enfield.jpeg" alt="Royal Enfield">
+<h3>Royal Enfield</h3>
+<p class="price" data-price="1500">₹1500/day</p>
+<button onclick="selectBike('Royal Enfield')">Book</button>
+</div>
+
+<div class="card" data-bike="KTM Duke">
+<img src="../project/ktm.jpeg" alt="KTM Duke">
+<h3>KTM Duke</h3>
+<p class="price" data-price="1800">₹1800/day</p>
+<button onclick="selectBike('KTM Duke')">Book</button>
+</div>
+
+<div class="card" data-bike="Yamaha R15">
+<img src="../project/r15.jpeg" alt="Yamaha R15">
+<h3>Yamaha R15</h3>
+<p class="price" data-price="1400">₹1400/day</p>
+<button onclick="selectBike('Yamaha R15')">Book</button>
+</div>
+</div>
+
+<!-- Dashboard -->
+<div class="dashboard" id="dashboard" style="display:none;">
+<h2>Your Dashboard</h2>
+<div id="history"></div>
+<div id="recommendations">
+<h3>AI Recommendations</h3>
+<div id="rec-bikes"></div>
+</div>
+<button onclick="toggleDashboard()">Hide Dashboard</button>
+</div>
+
+<div class="form-box">
+<h2>Book Now</h2>
+<form onsubmit="bookBike(event)">
+<input type="text" id="name" placeholder="Enter Name" required>
+<input type="tel" id="phone" placeholder="Enter Phone" required>
+<select id="bike" required>
+<option value="">Select Bike</option>
+<option>Royal Enfield</option>
+<option>KTM Duke</option>
+<option value="Yamaha R15">Yamaha R15</option>
+</select>
+<input type="date" id="date" required>
+<button type="submit">Confirm Booking</button>
+</form>
+<p id="msg"></p>
+</div>
+
+<a class="whatsapp" href="https://wa.me/917095362813" target="_blank" id="whatsapp-link">💬</a>
+
+<footer>
+<p>Admin: RENUKA YASASWINI | Phone: 7095362813 | Email: gundrathirenukayasaswini@gmail.com</p>
+<p>Powered by Local AI ML Recommendations</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
